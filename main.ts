@@ -1,6 +1,7 @@
-// Pump.fun 6H Paper Sprint entry: second-wave breakout bot, tidy-panda 6h sprint tune.
-// The grader runs `node /bot/main.ts`; the strategy lives in strategy.ts and
-// the SDK shim is the kit's sdk/ts/makefun-bot.ts, vendored byte for byte.
+// Entrypoint for the pump.fun 6h paper-trading sprint entry.
+// The grader runs `node /bot/main.ts` (Node 22 strips the types; no build,
+// no install, no dependencies). The wire protocol lives in the vendored SDK
+// shim; the trading logic lives in strategy.ts.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy } from './strategy.ts';
